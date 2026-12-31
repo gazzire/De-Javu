@@ -24,3 +24,11 @@ python install.py --remove
 ```
 python show.py C:\caminho\do\projeto
 ```
+
+## Testes
+
+```
+python -m unittest discover -s tests -t .
+```
+
+[MIT](LICENSE)
