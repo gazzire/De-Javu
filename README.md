@@ -18,3 +18,9 @@ The next conversation in the same folder receives the note for 14 days, marked a
 python install.py
 python install.py --remove
 ```
+
+## Read the note yourself
+
+```
+python show.py C:\path\to\project
+```
