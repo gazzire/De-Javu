@@ -14,6 +14,7 @@ import re
 import sys
 
 from hide import hide
+from repo import state
 
 REQUESTS, FILES = 5, 15
 
@@ -84,7 +85,8 @@ def save(event):
     if not requests:
         return None
     point = {"when": datetime.datetime.now().isoformat(timespec="minutes"), "project": project,
-             "requests": requests, "answer": answer, "files": files}
+             "requests": requests, "answer": answer, "files": files,
+             "git": [short(line, 200) for line in state(project)]}
     target = path_for(project)
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(json.dumps(point, ensure_ascii=False, indent=1), encoding="utf-8")
