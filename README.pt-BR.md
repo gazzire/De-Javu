@@ -9,3 +9,5 @@ Python 3.10 ou mais novo, sem instalar mais nada. Tudo fica no seu computador.
 ## O que guarda
 
 Os últimos cinco pedidos, a última resposta e os arquivos mudados pelas ferramentas de edição. Chaves e senhas que ele reconhece ficam escondidas. Arquivo mudado por comando de terminal não entra na lista.
+
+A próxima conversa na mesma pasta recebe o bilhete por 14 dias, marcado como registro e não como ordem. Conversa retomada não recebe.

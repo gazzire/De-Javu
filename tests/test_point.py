@@ -52,6 +52,22 @@ class PointTest(unittest.TestCase):
     def test_nothing_asked_saves_nothing(self):
         self.assertEqual(self.save([line("assistant", [{"type": "text", "text": "hi"}])]), [])
 
+    def test_note_is_handed_to_the_next_conversation(self):
+        self.save([line("user", "add the export button")])
+        event = {"cwd": str(self.folder), "source": "startup"}
+        text = json.loads(run("load_point.py", event, self.points))["hookSpecificOutput"]["additionalContext"]
+        self.assertIn("add the export button", text)
+        self.assertIn("not an order", text)
+        self.assertEqual(run("load_point.py", {**event, "source": "resume"}, self.points), "")
+        self.assertEqual(run("load_point.py", {**event, "cwd": str(self.folder / "other")}, self.points), "")
+
+    def test_old_note_is_left_out(self):
+        self.save([line("user", "old work")])
+        [path] = self.points.glob("*.json")
+        point = json.loads(path.read_text(encoding="utf-8"))
+        path.write_text(json.dumps({**point, "when": "2000-01-01T10:00"}), encoding="utf-8")
+        self.assertEqual(run("load_point.py", {"cwd": str(self.folder), "source": "startup"}, self.points), "")
+
 
 if __name__ == "__main__":
     unittest.main()
