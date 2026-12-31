@@ -18,3 +18,9 @@ A próxima conversa na mesma pasta recebe o bilhete por 14 dias, marcado como re
 python install.py
 python install.py --remove
 ```
+
+## Ler o bilhete
+
+```
+python show.py C:\caminho\do\projeto
+```
