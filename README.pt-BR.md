@@ -25,6 +25,16 @@ python install.py --remove
 python show.py C:\caminho\do\projeto
 ```
 
+## Continuar em outra IA
+
+Acabou o limite do Claude? Passe o trabalho para o Codex, Gemini ou Cursor:
+
+```
+python pass.py C:\caminho\do\projeto --file
+```
+
+Depois diga à outra IA: leia DEJAVU.md. O arquivo tem os últimos pedidos, a resposta e os arquivos mudados, com as chaves reconhecidas escondidas, e fica fora do git. Sem `--file` o bilhete só aparece na tela. A empresa da outra IA recebe o que ela ler, então olhe o arquivo antes.
+
 ## Testes
 
 ```
