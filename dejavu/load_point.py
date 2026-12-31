@@ -21,6 +21,8 @@ def note(event, now=None):
                  "Requests:", *(f"- {item}" for item in point["requests"])]
         if point["files"]:
             parts += ["Files changed:", *(f"- {item}" for item in point["files"])]
+        if point.get("git"):
+            parts += ["Repository when it stopped:", *(f"- {item}" for item in point["git"])]
         if point["answer"]:
             parts += ["Last answer:", point["answer"]]
     except (OSError, ValueError, KeyError, TypeError):

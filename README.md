@@ -8,7 +8,7 @@ Python 3.10+, nothing else to install. Everything stays on your computer.
 
 ## What it keeps
 
-The last five requests, the last answer and the files changed by the editing tools. Keys and passwords it recognizes are hidden. Files changed by terminal commands are not listed.
+The last five requests, the last answer and the files changed by the editing tools. Keys and passwords it recognizes are hidden. Files changed by terminal commands are not listed among them, but in a git project the note also has the branch, the last commits and what is not committed.
 
 The next conversation in the same folder receives the note for 14 days, marked as a record and not as an order. A resumed conversation does not receive it.
 

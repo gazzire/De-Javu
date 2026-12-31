@@ -13,7 +13,8 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "dejavu"))
 from load_point import note  # noqa: E402
-from save_point import read_talk  # noqa: E402
+from repo import state  # noqa: E402
+from save_point import read_talk, short  # noqa: E402
 
 NAME = "DEJAVU.md"
 MARK = "<!-- De-Javu -->"
@@ -43,6 +44,9 @@ def text_for(project):
              "", "Requests:", *(f"- {item}" for item in requests)]
     if files:
         parts += ["", "Files changed:", *(f"- {item}" for item in files)]
+    now = [short(line, 200) for line in state(project)]
+    if now:
+        parts += ["", "Repository now:", *(f"- {item}" for item in now)]
     if answer:
         parts += ["", "Last answer:", answer]
     return "\n".join(parts)
