@@ -5,3 +5,7 @@
 An automatic note for your next Claude Code conversation: when one ends, it records where you stopped; the next one in the same folder reads it.
 
 Python 3.10+, nothing else to install. Everything stays on your computer.
+
+## What it keeps
+
+The last five requests, the last answer and the files changed by the editing tools. Keys and passwords it recognizes are hidden. Files changed by terminal commands are not listed.

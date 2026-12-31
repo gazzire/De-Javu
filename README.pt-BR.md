@@ -5,3 +5,7 @@
 Um bilhete automático para a próxima conversa do Claude Code: quando uma termina, ele anota onde você parou; a próxima na mesma pasta já lê.
 
 Python 3.10 ou mais novo, sem instalar mais nada. Tudo fica no seu computador.
+
+## O que guarda
+
+Os últimos cinco pedidos, a última resposta e os arquivos mudados pelas ferramentas de edição. Chaves e senhas que ele reconhece ficam escondidas. Arquivo mudado por comando de terminal não entra na lista.
