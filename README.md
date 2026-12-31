@@ -25,6 +25,16 @@ python install.py --remove
 python show.py C:\path\to\project
 ```
 
+## Continue in another assistant
+
+Out of Claude usage? Pass the work to Codex, Gemini or Cursor:
+
+```
+python pass.py C:\path\to\project --file
+```
+
+Then tell the other assistant: read DEJAVU.md. The file has the last requests, answer and changed files, with recognized keys hidden, and is kept out of git. Without `--file` the note is only printed. The other company receives what the assistant reads, so look at the file first.
+
 ## Tests
 
 ```
