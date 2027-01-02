@@ -1,3 +1,5 @@
+![De-Javu](capa-dejavu-animado.gif)
+
 # De-Javu
 
 [![Leia em português](https://img.shields.io/badge/Leia%20em-portugu%C3%AAs-2ea44f)](README.pt-BR.md)
