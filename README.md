@@ -1,4 +1,4 @@
-![De-Javu](capa-dejavu-animado.gif)
+![De-Javu](capa-dejavu-grande.gif)
 
 # De-Javu
 
